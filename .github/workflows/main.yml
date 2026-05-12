@@ -1,0 +1,16 @@
+name: Minha Primeira Linha de Montagem
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  exemplo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar arquivos
+        uses: actions/checkout@v4
+
+      - name: Mostrar mensagem
+        run: echo "Funcionou
